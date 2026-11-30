@@ -23,7 +23,7 @@ As of November 2026, the verified ThinkCapital discount code is PFD — 10% OFF,
 ## Latest ThinkCapital deal: 40% Off Everything - Black Friday
 
 - Published: 2026-11-12
-- Offer ends: 2026-11-29
+- Offer ends: 2026-11-29 (ended)
 - Offer: 40% off
 - Event: Black Friday
 - Scope: All Challenges
@@ -42,7 +42,7 @@ No. It is a standing code — there is no start date and no end date. Promotiona
 
 **How much is the current ThinkCapital deal?**
 
-**40% Off Everything - Black Friday** — published 2026-11-12. Offer ends: 2026-11-29. The offer is 40% off.
+**40% Off Everything - Black Friday** — published 2026-11-12. Offer ends: 2026-11-29 (ended). The offer is 40% off.
 
 ---
 
@@ -54,7 +54,7 @@ Total deals tracked: **31**
 
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
-| 2026-11-12 | ThinkCapital: 40% Off Everything - Black Friday | 40% off | 2026-11-29 | Black Friday | [View Deal](https://propfirmdiscount.com/deals/thinkcapital/thinkcapital-40-off-everything-black-friday/) |
+| 2026-11-12 | ThinkCapital: 40% Off Everything - Black Friday | 40% off | 2026-11-29 (ended) | Black Friday | [View Deal](https://propfirmdiscount.com/deals/thinkcapital/thinkcapital-40-off-everything-black-friday/) |
 | 2026-09-21 | ThinkCapital: 15% Off Challenge Pricing and Instant Funding | 15% off | Ended | — | [View Deal](https://propfirmdiscount.com/deals/thinkcapital/thinkcapital-15-off-accounts/) |
 | 2026-09-07 | ThinkCapital: 20% Off $2,500 - $50,000 Evaluation Accounts | 20% off | Ended | Labor Day | [View Deal](https://propfirmdiscount.com/deals/thinkcapital/labor-day-20-discount-2500-50000/) |
 | 2026-08-24 | ThinkCapital: 20% Off $2,500 - $50,000 Evaluation Challenge Pricing | 20% off | Ended | — | [View Deal](https://propfirmdiscount.com/deals/thinkcapital/thinkcapital-20-discount-2500-50000-evaluations/) |

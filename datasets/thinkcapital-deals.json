@@ -1,7 +1,29 @@
 [
   {
+    "deal_id": 13525,
+    "title": "Cyber Monday: 50% Off Every Account (code PFD)",
+    "offer_type": "coupon",
+    "discount_value": "50%",
+    "scope": [
+      "All Challenges And Instant Accounts"
+    ],
+    "date_published": "2026-11-30",
+    "date_exp": "2026-12-06",
+    "event": "Cyber Monday",
+    "last_verified": "2026-11-30",
+    "post_url": "https://propfirmdiscount.com/deals/thinkcapital/thinkcapital-cyber-monday-50-off-every-account/",
+    "prop_firm": "ThinkCapital",
+    "prop_firm_slug": "thinkcapital",
+    "standing_code": "PFD",
+    "standing_discount": "50%",
+    "activation_link": "https://propfirmdiscount.com/go/thinkcapital",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/thinkcapital/",
+    "code": "PFD",
+    "code_state": "standing"
+  },
+  {
     "deal_id": 13223,
-    "title": "40% Off Everything - Black Friday",
+    "title": "40% Off Everything - Black Friday (code PFD)",
     "offer_type": "coupon",
     "discount_value": "40%",
     "scope": [
@@ -15,13 +37,15 @@
     "prop_firm": "ThinkCapital",
     "prop_firm_slug": "thinkcapital",
     "standing_code": "PFD",
-    "standing_discount": "10%",
+    "standing_discount": "50%",
     "activation_link": "https://propfirmdiscount.com/go/thinkcapital",
-    "firm_page_url": "https://propfirmdiscount.com/prop-firm/thinkcapital/"
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/thinkcapital/",
+    "code": "PFD",
+    "code_state": "standing"
   },
   {
     "deal_id": 12695,
-    "title": "15% Off Challenge Pricing and Instant Funding",
+    "title": "15% Off Challenge Pricing and Instant Funding (code PFD)",
     "offer_type": "coupon",
     "discount_value": "15%",
     "scope": [
@@ -35,13 +59,15 @@
     "prop_firm": "ThinkCapital",
     "prop_firm_slug": "thinkcapital",
     "standing_code": "PFD",
-    "standing_discount": "10%",
+    "standing_discount": "50%",
     "activation_link": "https://propfirmdiscount.com/go/thinkcapital",
-    "firm_page_url": "https://propfirmdiscount.com/prop-firm/thinkcapital/"
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/thinkcapital/",
+    "code": "PFD",
+    "code_state": "standing"
   },
   {
     "deal_id": 12571,
-    "title": "20% Off $2,500 - $50,000 Evaluation Accounts",
+    "title": "20% Off $2,500 - $50,000 Evaluation Accounts (code PFD)",
     "offer_type": "coupon",
     "discount_value": "20%",
     "scope": [
@@ -55,13 +81,15 @@
     "prop_firm": "ThinkCapital",
     "prop_firm_slug": "thinkcapital",
     "standing_code": "PFD",
-    "standing_discount": "10%",
+    "standing_discount": "50%",
     "activation_link": "https://propfirmdiscount.com/go/thinkcapital",
-    "firm_page_url": "https://propfirmdiscount.com/prop-firm/thinkcapital/"
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/thinkcapital/",
+    "code": "PFD",
+    "code_state": "standing"
   },
   {
     "deal_id": 12498,
-    "title": "20% Off $2,500 - $50,000 Evaluation Challenge Pricing",
+    "title": "20% Off $2,500 - $50,000 Evaluation Challenge Pricing (code PFD)",
     "offer_type": "coupon",
     "discount_value": "20%",
     "scope": [
@@ -75,13 +103,15 @@
     "prop_firm": "ThinkCapital",
     "prop_firm_slug": "thinkcapital",
     "standing_code": "PFD",
-    "standing_discount": "10%",
+    "standing_discount": "50%",
     "activation_link": "https://propfirmdiscount.com/go/thinkcapital",
-    "firm_page_url": "https://propfirmdiscount.com/prop-firm/thinkcapital/"
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/thinkcapital/",
+    "code": "PFD",
+    "code_state": "standing"
   },
   {
     "deal_id": 12455,
-    "title": "15% Off $2,500 to $50,000 Trading Challenges",
+    "title": "15% Off $2,500 to $50,000 Trading Challenges (code PFD)",
     "offer_type": "coupon",
     "discount_value": "15%",
     "scope": [
@@ -95,13 +125,15 @@
     "prop_firm": "ThinkCapital",
     "prop_firm_slug": "thinkcapital",
     "standing_code": "PFD",
-    "standing_discount": "10%",
+    "standing_discount": "50%",
     "activation_link": "https://propfirmdiscount.com/go/thinkcapital",
-    "firm_page_url": "https://propfirmdiscount.com/prop-firm/thinkcapital/"
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/thinkcapital/",
+    "code": "PFD",
+    "code_state": "standing"
   },
   {
     "deal_id": 12386,
-    "title": "15% Discount on $2,500 - $50,000 Evaluation Accounts",
+    "title": "15% Discount on $2,500 - $50,000 Evaluation Accounts (code PFD)",
     "offer_type": "coupon",
     "discount_value": "15%",
     "scope": [
@@ -115,13 +147,15 @@
     "prop_firm": "ThinkCapital",
     "prop_firm_slug": "thinkcapital",
     "standing_code": "PFD",
-    "standing_discount": "10%",
+    "standing_discount": "50%",
     "activation_link": "https://propfirmdiscount.com/go/thinkcapital",
-    "firm_page_url": "https://propfirmdiscount.com/prop-firm/thinkcapital/"
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/thinkcapital/",
+    "code": "PFD",
+    "code_state": "standing"
   },
   {
     "deal_id": 12280,
-    "title": "20% Off $2,500 to $50,000 Accounts",
+    "title": "20% Off $2,500 to $50,000 Accounts (code PFD)",
     "offer_type": "coupon",
     "discount_value": "20%",
     "scope": [
@@ -135,13 +169,15 @@
     "prop_firm": "ThinkCapital",
     "prop_firm_slug": "thinkcapital",
     "standing_code": "PFD",
-    "standing_discount": "10%",
+    "standing_discount": "50%",
     "activation_link": "https://propfirmdiscount.com/go/thinkcapital",
-    "firm_page_url": "https://propfirmdiscount.com/prop-firm/thinkcapital/"
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/thinkcapital/",
+    "code": "PFD",
+    "code_state": "standing"
   },
   {
     "deal_id": 12208,
-    "title": "Father's Day Offer: 20% Off $2,500 - $50,000 Accounts",
+    "title": "Father's Day Offer: 20% Off $2,500 - $50,000 Accounts (code PFD)",
     "offer_type": "coupon",
     "discount_value": "20%",
     "scope": [
@@ -155,13 +191,15 @@
     "prop_firm": "ThinkCapital",
     "prop_firm_slug": "thinkcapital",
     "standing_code": "PFD",
-    "standing_discount": "10%",
+    "standing_discount": "50%",
     "activation_link": "https://propfirmdiscount.com/go/thinkcapital",
-    "firm_page_url": "https://propfirmdiscount.com/prop-firm/thinkcapital/"
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/thinkcapital/",
+    "code": "PFD",
+    "code_state": "standing"
   },
   {
     "deal_id": 12046,
-    "title": "Save 20% on Account Purchase Cost for $2,500 to $50K Challenges",
+    "title": "Save 20% on Account Purchase Cost for $2,500 to $50K Challenges (code PFD)",
     "offer_type": "coupon",
     "discount_value": "20%",
     "scope": [
@@ -175,13 +213,15 @@
     "prop_firm": "ThinkCapital",
     "prop_firm_slug": "thinkcapital",
     "standing_code": "PFD",
-    "standing_discount": "10%",
+    "standing_discount": "50%",
     "activation_link": "https://propfirmdiscount.com/go/thinkcapital",
-    "firm_page_url": "https://propfirmdiscount.com/prop-firm/thinkcapital/"
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/thinkcapital/",
+    "code": "PFD",
+    "code_state": "standing"
   },
   {
     "deal_id": 12000,
-    "title": "15% Off Bolt Instant Access Initial Entry Fee",
+    "title": "15% Off Bolt Instant Access Initial Entry Fee (code PFD)",
     "offer_type": "coupon",
     "discount_value": "15%",
     "scope": [
@@ -195,13 +235,15 @@
     "prop_firm": "ThinkCapital",
     "prop_firm_slug": "thinkcapital",
     "standing_code": "PFD",
-    "standing_discount": "10%",
+    "standing_discount": "50%",
     "activation_link": "https://propfirmdiscount.com/go/thinkcapital",
-    "firm_page_url": "https://propfirmdiscount.com/prop-firm/thinkcapital/"
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/thinkcapital/",
+    "code": "PFD",
+    "code_state": "standing"
   },
   {
     "deal_id": 11905,
-    "title": "15% Discount on $5K to $50K Evaluation Accounts for Mother's Day",
+    "title": "15% Discount on $5K to $50K Evaluation Accounts for Mother's Day (code PFD)",
     "offer_type": "coupon",
     "discount_value": "15%",
     "scope": [
@@ -215,13 +257,15 @@
     "prop_firm": "ThinkCapital",
     "prop_firm_slug": "thinkcapital",
     "standing_code": "PFD",
-    "standing_discount": "10%",
+    "standing_discount": "50%",
     "activation_link": "https://propfirmdiscount.com/go/thinkcapital",
-    "firm_page_url": "https://propfirmdiscount.com/prop-firm/thinkcapital/"
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/thinkcapital/",
+    "code": "PFD",
+    "code_state": "standing"
   },
   {
     "deal_id": 11829,
-    "title": "15% Off $50K Evaluation Accounts",
+    "title": "15% Off $50K Evaluation Accounts (code PFD)",
     "offer_type": "coupon",
     "discount_value": "15%",
     "scope": [
@@ -235,13 +279,15 @@
     "prop_firm": "ThinkCapital",
     "prop_firm_slug": "thinkcapital",
     "standing_code": "PFD",
-    "standing_discount": "10%",
+    "standing_discount": "50%",
     "activation_link": "https://propfirmdiscount.com/go/thinkcapital",
-    "firm_page_url": "https://propfirmdiscount.com/prop-firm/thinkcapital/"
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/thinkcapital/",
+    "code": "PFD",
+    "code_state": "standing"
   },
   {
     "deal_id": 11828,
-    "title": "25% Off $5K to $25K Evaluation Accounts",
+    "title": "25% Off $5K to $25K Evaluation Accounts (code PFD)",
     "offer_type": "coupon",
     "discount_value": "25%",
     "scope": [
@@ -255,13 +301,15 @@
     "prop_firm": "ThinkCapital",
     "prop_firm_slug": "thinkcapital",
     "standing_code": "PFD",
-    "standing_discount": "10%",
+    "standing_discount": "50%",
     "activation_link": "https://propfirmdiscount.com/go/thinkcapital",
-    "firm_page_url": "https://propfirmdiscount.com/prop-firm/thinkcapital/"
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/thinkcapital/",
+    "code": "PFD",
+    "code_state": "standing"
   },
   {
     "deal_id": 11767,
-    "title": "20% Off Initial Evaluation Account Purchase",
+    "title": "20% Off Initial Evaluation Account Purchase (code PFD)",
     "offer_type": "coupon",
     "discount_value": "20%",
     "scope": [
@@ -275,13 +323,15 @@
     "prop_firm": "ThinkCapital",
     "prop_firm_slug": "thinkcapital",
     "standing_code": "PFD",
-    "standing_discount": "10%",
+    "standing_discount": "50%",
     "activation_link": "https://propfirmdiscount.com/go/thinkcapital",
-    "firm_page_url": "https://propfirmdiscount.com/prop-firm/thinkcapital/"
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/thinkcapital/",
+    "code": "PFD",
+    "code_state": "standing"
   },
   {
     "deal_id": 11631,
-    "title": "25% Reduction on 5K-25K Challenge Pricing",
+    "title": "25% Reduction on 5K-25K Challenge Pricing (code PFD)",
     "offer_type": "coupon",
     "discount_value": "25%",
     "scope": [
@@ -295,13 +345,15 @@
     "prop_firm": "ThinkCapital",
     "prop_firm_slug": "thinkcapital",
     "standing_code": "PFD",
-    "standing_discount": "10%",
+    "standing_discount": "50%",
     "activation_link": "https://propfirmdiscount.com/go/thinkcapital",
-    "firm_page_url": "https://propfirmdiscount.com/prop-firm/thinkcapital/"
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/thinkcapital/",
+    "code": "PFD",
+    "code_state": "standing"
   },
   {
     "deal_id": 11502,
-    "title": "20% Off Evaluation Challenges",
+    "title": "20% Off Evaluation Challenges (code PFD)",
     "offer_type": "coupon",
     "discount_value": "20%",
     "scope": [
@@ -315,13 +367,15 @@
     "prop_firm": "ThinkCapital",
     "prop_firm_slug": "thinkcapital",
     "standing_code": "PFD",
-    "standing_discount": "10%",
+    "standing_discount": "50%",
     "activation_link": "https://propfirmdiscount.com/go/thinkcapital",
-    "firm_page_url": "https://propfirmdiscount.com/prop-firm/thinkcapital/"
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/thinkcapital/",
+    "code": "PFD",
+    "code_state": "standing"
   },
   {
     "deal_id": 11491,
-    "title": "20% Off 5K to 50K Evaluation Accounts for Eid Al-Fitr",
+    "title": "20% Off 5K to 50K Evaluation Accounts for Eid Al-Fitr (code PFD)",
     "offer_type": "coupon",
     "discount_value": "20%",
     "scope": [
@@ -335,13 +389,15 @@
     "prop_firm": "ThinkCapital",
     "prop_firm_slug": "thinkcapital",
     "standing_code": "PFD",
-    "standing_discount": "10%",
+    "standing_discount": "50%",
     "activation_link": "https://propfirmdiscount.com/go/thinkcapital",
-    "firm_page_url": "https://propfirmdiscount.com/prop-firm/thinkcapital/"
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/thinkcapital/",
+    "code": "PFD",
+    "code_state": "standing"
   },
   {
     "deal_id": 11370,
-    "title": "25% Off All Challenges for International Women's Day",
+    "title": "25% Off All Challenges for International Women's Day (code PFD)",
     "offer_type": "coupon",
     "discount_value": "25%",
     "scope": [
@@ -355,13 +411,15 @@
     "prop_firm": "ThinkCapital",
     "prop_firm_slug": "thinkcapital",
     "standing_code": "PFD",
-    "standing_discount": "10%",
+    "standing_discount": "50%",
     "activation_link": "https://propfirmdiscount.com/go/thinkcapital",
-    "firm_page_url": "https://propfirmdiscount.com/prop-firm/thinkcapital/"
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/thinkcapital/",
+    "code": "PFD",
+    "code_state": "standing"
   },
   {
     "deal_id": 11340,
-    "title": "20% Off All Evaluation Accounts For Holi",
+    "title": "20% Off All Evaluation Accounts For Holi (code PFD)",
     "offer_type": "coupon",
     "discount_value": "20%",
     "scope": [
@@ -375,13 +433,15 @@
     "prop_firm": "ThinkCapital",
     "prop_firm_slug": "thinkcapital",
     "standing_code": "PFD",
-    "standing_discount": "10%",
+    "standing_discount": "50%",
     "activation_link": "https://propfirmdiscount.com/go/thinkcapital",
-    "firm_page_url": "https://propfirmdiscount.com/prop-firm/thinkcapital/"
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/thinkcapital/",
+    "code": "PFD",
+    "code_state": "standing"
   },
   {
     "deal_id": 11197,
-    "title": "25% Off All Evaluation Accounts During Ramadan Promo",
+    "title": "25% Off All Evaluation Accounts During Ramadan Promo (code PFD)",
     "offer_type": "coupon",
     "discount_value": "25%",
     "scope": [
@@ -395,13 +455,15 @@
     "prop_firm": "ThinkCapital",
     "prop_firm_slug": "thinkcapital",
     "standing_code": "PFD",
-    "standing_discount": "10%",
+    "standing_discount": "50%",
     "activation_link": "https://propfirmdiscount.com/go/thinkcapital",
-    "firm_page_url": "https://propfirmdiscount.com/prop-firm/thinkcapital/"
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/thinkcapital/",
+    "code": "PFD",
+    "code_state": "standing"
   },
   {
     "deal_id": 11153,
-    "title": "20% Price Reduction on Trading Challenges",
+    "title": "20% Price Reduction on Trading Challenges (code PFD)",
     "offer_type": "coupon",
     "discount_value": "20%",
     "scope": [
@@ -415,13 +477,15 @@
     "prop_firm": "ThinkCapital",
     "prop_firm_slug": "thinkcapital",
     "standing_code": "PFD",
-    "standing_discount": "10%",
+    "standing_discount": "50%",
     "activation_link": "https://propfirmdiscount.com/go/thinkcapital",
-    "firm_page_url": "https://propfirmdiscount.com/prop-firm/thinkcapital/"
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/thinkcapital/",
+    "code": "PFD",
+    "code_state": "standing"
   },
   {
     "deal_id": 11074,
-    "title": "25% Off Entry Fee + TradingView Giveaway",
+    "title": "25% Off Entry Fee + TradingView Giveaway (code PFD)",
     "offer_type": "deal",
     "discount_value": "25%",
     "scope": [
@@ -435,13 +499,15 @@
     "prop_firm": "ThinkCapital",
     "prop_firm_slug": "thinkcapital",
     "standing_code": "PFD",
-    "standing_discount": "10%",
+    "standing_discount": "50%",
     "activation_link": "https://propfirmdiscount.com/go/thinkcapital",
-    "firm_page_url": "https://propfirmdiscount.com/prop-firm/thinkcapital/"
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/thinkcapital/",
+    "code": "PFD",
+    "code_state": "standing"
   },
   {
     "deal_id": 10320,
-    "title": "12 Days of Christmas: 30% OFF + Free Challenge",
+    "title": "12 Days of Christmas: 30% OFF + Free Challenge (code PFD)",
     "offer_type": "coupon",
     "discount_value": "30%",
     "scope": [
@@ -455,13 +521,15 @@
     "prop_firm": "ThinkCapital",
     "prop_firm_slug": "thinkcapital",
     "standing_code": "PFD",
-    "standing_discount": "10%",
+    "standing_discount": "50%",
     "activation_link": "https://propfirmdiscount.com/go/thinkcapital",
-    "firm_page_url": "https://propfirmdiscount.com/prop-firm/thinkcapital/"
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/thinkcapital/",
+    "code": "PFD",
+    "code_state": "standing"
   },
   {
     "deal_id": 10043,
-    "title": "Cyber Monday Offer: 38% OFF + Free Challenge at Payout",
+    "title": "Cyber Monday Offer: 38% OFF + Free Challenge at Payout (code PFD)",
     "offer_type": "coupon",
     "discount_value": "38%",
     "scope": [
@@ -475,13 +543,15 @@
     "prop_firm": "ThinkCapital",
     "prop_firm_slug": "thinkcapital",
     "standing_code": "PFD",
-    "standing_discount": "10%",
+    "standing_discount": "50%",
     "activation_link": "https://propfirmdiscount.com/go/thinkcapital",
-    "firm_page_url": "https://propfirmdiscount.com/prop-firm/thinkcapital/"
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/thinkcapital/",
+    "code": "PFD",
+    "code_state": "standing"
   },
   {
     "deal_id": 9959,
-    "title": "Black Friday Sale: 40% OFF + Free Challenge Reward",
+    "title": "Black Friday Sale: 40% OFF + Free Challenge Reward (code PFD)",
     "offer_type": "coupon",
     "discount_value": "40%",
     "scope": [
@@ -495,13 +565,15 @@
     "prop_firm": "ThinkCapital",
     "prop_firm_slug": "thinkcapital",
     "standing_code": "PFD",
-    "standing_discount": "10%",
+    "standing_discount": "50%",
     "activation_link": "https://propfirmdiscount.com/go/thinkcapital",
-    "firm_page_url": "https://propfirmdiscount.com/prop-firm/thinkcapital/"
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/thinkcapital/",
+    "code": "PFD",
+    "code_state": "standing"
   },
   {
     "deal_id": 9866,
-    "title": "Thanksgiving Special: 25% Off All Challenges",
+    "title": "Thanksgiving Special: 25% Off All Challenges (code PFD)",
     "offer_type": "coupon",
     "discount_value": "25%",
     "scope": [
@@ -515,13 +587,15 @@
     "prop_firm": "ThinkCapital",
     "prop_firm_slug": "thinkcapital",
     "standing_code": "PFD",
-    "standing_discount": "10%",
+    "standing_discount": "50%",
     "activation_link": "https://propfirmdiscount.com/go/thinkcapital",
-    "firm_page_url": "https://propfirmdiscount.com/prop-firm/thinkcapital/"
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/thinkcapital/",
+    "code": "PFD",
+    "code_state": "standing"
   },
   {
     "deal_id": 9734,
-    "title": "30% OFF All Challenges (Nov 10–17) + $10 Donation to WWP per Purchase",
+    "title": "30% OFF All Challenges (Nov 10–17) + $10 Donation to WWP per Purchase (code PFD)",
     "offer_type": "coupon",
     "discount_value": "30%",
     "scope": [
@@ -535,13 +609,15 @@
     "prop_firm": "ThinkCapital",
     "prop_firm_slug": "thinkcapital",
     "standing_code": "PFD",
-    "standing_discount": "10%",
+    "standing_discount": "50%",
     "activation_link": "https://propfirmdiscount.com/go/thinkcapital",
-    "firm_page_url": "https://propfirmdiscount.com/prop-firm/thinkcapital/"
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/thinkcapital/",
+    "code": "PFD",
+    "code_state": "standing"
   },
   {
     "deal_id": 9381,
-    "title": "Diwali: 35% OFF on 5K–50K Challenges (Oct 20–26)",
+    "title": "Diwali: 35% OFF on 5K–50K Challenges (Oct 20–26) (code PFD)",
     "offer_type": "coupon",
     "discount_value": "35%",
     "scope": [
@@ -555,13 +631,15 @@
     "prop_firm": "ThinkCapital",
     "prop_firm_slug": "thinkcapital",
     "standing_code": "PFD",
-    "standing_discount": "10%",
+    "standing_discount": "50%",
     "activation_link": "https://propfirmdiscount.com/go/thinkcapital",
-    "firm_page_url": "https://propfirmdiscount.com/prop-firm/thinkcapital/"
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/thinkcapital/",
+    "code": "PFD",
+    "code_state": "standing"
   },
   {
     "deal_id": 9270,
-    "title": "30% OFF All Challenges (Canadian Thanksgiving, Ends Oct 20)",
+    "title": "30% OFF All Challenges (Canadian Thanksgiving, Ends Oct 20) (code PFD)",
     "offer_type": "coupon",
     "discount_value": "30%",
     "scope": [
@@ -575,13 +653,15 @@
     "prop_firm": "ThinkCapital",
     "prop_firm_slug": "thinkcapital",
     "standing_code": "PFD",
-    "standing_discount": "10%",
+    "standing_discount": "50%",
     "activation_link": "https://propfirmdiscount.com/go/thinkcapital",
-    "firm_page_url": "https://propfirmdiscount.com/prop-firm/thinkcapital/"
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/thinkcapital/",
+    "code": "PFD",
+    "code_state": "standing"
   },
   {
     "deal_id": 9002,
-    "title": "25% Off All Challenges + Win 3 Months of TradingView Essential (50 Winners)",
+    "title": "25% Off All Challenges + Win 3 Months of TradingView Essential (50 Winners) (code PFD)",
     "offer_type": "coupon",
     "discount_value": "25%",
     "scope": [
@@ -595,13 +675,15 @@
     "prop_firm": "ThinkCapital",
     "prop_firm_slug": "thinkcapital",
     "standing_code": "PFD",
-    "standing_discount": "10%",
+    "standing_discount": "50%",
     "activation_link": "https://propfirmdiscount.com/go/thinkcapital",
-    "firm_page_url": "https://propfirmdiscount.com/prop-firm/thinkcapital/"
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/thinkcapital/",
+    "code": "PFD",
+    "code_state": "standing"
   },
   {
     "deal_id": 7793,
-    "title": "30% OFF All Challenges + Free Same-Size Challenge on Payout + Free 10K Nexus",
+    "title": "30% OFF All Challenges + Free Same-Size Challenge on Payout + Free 10K Nexus (code PFD)",
     "offer_type": "coupon",
     "discount_value": "30%",
     "scope": [
@@ -615,8 +697,10 @@
     "prop_firm": "ThinkCapital",
     "prop_firm_slug": "thinkcapital",
     "standing_code": "PFD",
-    "standing_discount": "10%",
+    "standing_discount": "50%",
     "activation_link": "https://propfirmdiscount.com/go/thinkcapital",
-    "firm_page_url": "https://propfirmdiscount.com/prop-firm/thinkcapital/"
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/thinkcapital/",
+    "code": "PFD",
+    "code_state": "standing"
   }
 ]

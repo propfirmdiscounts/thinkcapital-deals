@@ -23,7 +23,7 @@ As of December 2026, the verified ThinkCapital discount code is PFD — 50% OFF,
 ## Latest ThinkCapital deal: Cyber Monday: 50% Off Every Account (code PFD)
 
 - Published: 2026-11-30
-- Offer ends: 2026-12-07
+- Offer ends: 2026-12-07 (ended)
 - Offer: 50% off
 - Event: Cyber Monday
 - Scope: All Challenges And Instant Accounts
@@ -42,7 +42,7 @@ No. It is a standing code — there is no start date and no end date. Promotiona
 
 **How much is the current ThinkCapital deal?**
 
-**Cyber Monday: 50% Off Every Account (code PFD)** — published 2026-11-30. Offer ends: 2026-12-07. The offer is 50% off.
+**Cyber Monday: 50% Off Every Account (code PFD)** — published 2026-11-30. Offer ends: 2026-12-07 (ended). The offer is 50% off.
 
 ---
 
@@ -54,7 +54,7 @@ Total deals tracked: **32**
 
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
-| 2026-11-30 | ThinkCapital: Cyber Monday: 50% Off Every Account (code PFD) | 50% off | 2026-12-07 | Cyber Monday | [View Deal](https://propfirmdiscount.com/deals/thinkcapital/thinkcapital-cyber-monday-50-off-every-account/) |
+| 2026-11-30 | ThinkCapital: Cyber Monday: 50% Off Every Account (code PFD) | 50% off | 2026-12-07 (ended) | Cyber Monday | [View Deal](https://propfirmdiscount.com/deals/thinkcapital/thinkcapital-cyber-monday-50-off-every-account/) |
 | 2026-11-12 | ThinkCapital: 40% Off Everything - Black Friday (code PFD) | 40% off | 2026-11-29 (ended) | Black Friday | [View Deal](https://propfirmdiscount.com/deals/thinkcapital/thinkcapital-40-off-everything-black-friday/) |
 | 2026-09-21 | ThinkCapital: 15% Off Challenge Pricing and Instant Funding (code PFD) | 15% off | Ended | — | [View Deal](https://propfirmdiscount.com/deals/thinkcapital/thinkcapital-15-off-accounts/) |
 | 2026-09-07 | ThinkCapital: 20% Off $2,500 - $50,000 Evaluation Accounts (code PFD) | 20% off | Ended | Labor Day | [View Deal](https://propfirmdiscount.com/deals/thinkcapital/labor-day-20-discount-2500-50000/) |

@@ -13,7 +13,7 @@ As of December 2026, the verified ThinkCapital discount code is PFD — 50% OFF,
 - Discount: 50% off (what the code takes off the firm's newest deal; it applies to every ThinkCapital deal, whatever form that deal is stated in)
 - Valid: Standing code — no published expiry date
 - Last deal published: 2026-11-30
-- Trustpilot: [4/5 (603 reviews)](https://www.trustpilot.com/review/thinkcapital.com)
+- Trustpilot: [4/5 (604 reviews)](https://www.trustpilot.com/review/thinkcapital.com)
 - GitHub repository: [ThinkCapital Discount Code & Deals History Repository](https://github.com/propfirmdiscounts/thinkcapital-deals)
 - Activate: [Activate ThinkCapital Discount Code](https://propfirmdiscount.com/go/thinkcapital)
 - Firm page: [ThinkCapital Page on PropFirmDiscount](https://propfirmdiscount.com/prop-firm/thinkcapital/)

@@ -2,7 +2,10 @@
 
 As of December 2026, the verified ThinkCapital discount code is PFD — 30% OFF, which can be applied on the checkout page anytime. The newest is "Christmas 30% Off, Free on Payout (code PFD)".
 
-> TradingView-based trading is the hook at ThinkCapital, and this profile pairs company information, contact details and trader reviews with regular fees by account type and size. LIGHTNING, DUAL STEP, NEXUS, BOLT and BOLT FLEX evaluations cover the Forex and CFD range, each with profit target, drawdown, consistency and payout rules, while the built-in backtesting and training tools add context beyond the entry fee. Current deals and discount codes are listed on the separate ThinkCapital deals page.
+> The only Prop Firm to build your personal account.
+> - Trade directly from TradingView.
+> - Trader's Gym. Free buil-in backtest tool.
+> Trade with ThinkCapital and manage up to $1M.
 >
 > — ThinkCapital, in its own description on [its Trustpilot profile](https://www.trustpilot.com/review/thinkcapital.com)
 

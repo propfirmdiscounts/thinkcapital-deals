@@ -23,7 +23,7 @@ As of December 2026, the verified ThinkCapital discount code is PFD — 50% OFF,
 ## Latest ThinkCapital deal: 12 Days Giveaway, $225K in Prizes (code PFD)
 
 - Published: 2026-12-17
-- Offer ends: 2026-12-25
+- Offer ends: 2026-12-25 (ended)
 - Offer: $225K in Prizes
 - Event: Christmas
 - Scope: New Traders Only, Free Account Creation 14-25 December 2026, Simulated Lightning, Nexus, Bolt Or Bolt Flex Accounts
@@ -42,7 +42,7 @@ No. It is a standing code — there is no start date and no end date. Promotiona
 
 **How much is the current ThinkCapital deal?**
 
-**12 Days Giveaway, $225K in Prizes (code PFD)** — published 2026-12-17. Offer ends: 2026-12-25. The offer is $225K in Prizes.
+**12 Days Giveaway, $225K in Prizes (code PFD)** — published 2026-12-17. Offer ends: 2026-12-25 (ended). The offer is $225K in Prizes.
 
 ---
 
@@ -54,7 +54,7 @@ Total deals tracked: **34**
 
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
-| 2026-12-17 | ThinkCapital: 12 Days Giveaway, $225K in Prizes (code PFD) | $225K in Prizes | 2026-12-25 | Christmas | [View Deal](https://propfirmdiscount.com/deals/thinkcapital/thinkcapital-12-days-giveaway-225k-prizes/) |
+| 2026-12-17 | ThinkCapital: 12 Days Giveaway, $225K in Prizes (code PFD) | $225K in Prizes | 2026-12-25 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/thinkcapital/thinkcapital-12-days-giveaway-225k-prizes/) |
 | 2026-12-14 | ThinkCapital: Christmas 30% Off, Free on Payout (code PFD) | 30% off | 2026-12-30 | Christmas | [View Deal](https://propfirmdiscount.com/deals/thinkcapital/thinkcapital-christmas-30-off-free-account-first-payout/) |
 | 2026-11-30 | ThinkCapital: Cyber Monday: 50% Off Every Account (code PFD) | 50% off | 2026-12-07 (ended) | Cyber Monday | [View Deal](https://propfirmdiscount.com/deals/thinkcapital/thinkcapital-cyber-monday-50-off-every-account/) |
 | 2026-11-12 | ThinkCapital: 40% Off Everything - Black Friday (code PFD) | 40% off | 2026-11-29 (ended) | Black Friday | [View Deal](https://propfirmdiscount.com/deals/thinkcapital/thinkcapital-40-off-everything-black-friday/) |

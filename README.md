@@ -55,7 +55,7 @@ Total deals tracked: **34**
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
 | 2026-12-17 | ThinkCapital: 12 Days Giveaway, $225K in Prizes (code PFD) | $225K in Prizes | 2026-12-25 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/thinkcapital/thinkcapital-12-days-giveaway-225k-prizes/) |
-| 2026-12-14 | ThinkCapital: Christmas 30% Off, Free on Payout (code PFD) | 30% off | 2026-12-30 | Christmas | [View Deal](https://propfirmdiscount.com/deals/thinkcapital/thinkcapital-christmas-30-off-free-account-first-payout/) |
+| 2026-12-14 | ThinkCapital: Christmas 30% Off, Free on Payout (code PFD) | 30% off | 2026-12-30 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/thinkcapital/thinkcapital-christmas-30-off-free-account-first-payout/) |
 | 2026-11-30 | ThinkCapital: Cyber Monday: 50% Off Every Account (code PFD) | 50% off | 2026-12-07 (ended) | Cyber Monday | [View Deal](https://propfirmdiscount.com/deals/thinkcapital/thinkcapital-cyber-monday-50-off-every-account/) |
 | 2026-11-12 | ThinkCapital: 40% Off Everything - Black Friday (code PFD) | 40% off | 2026-11-29 (ended) | Black Friday | [View Deal](https://propfirmdiscount.com/deals/thinkcapital/thinkcapital-40-off-everything-black-friday/) |
 | 2026-09-21 | ThinkCapital: 15% Off Challenge Pricing and Instant Funding (code PFD) | 15% off | Ended | — | [View Deal](https://propfirmdiscount.com/deals/thinkcapital/thinkcapital-15-off-accounts/) |

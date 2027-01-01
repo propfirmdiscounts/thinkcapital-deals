@@ -1,6 +1,6 @@
 # ThinkCapital Discount Code, Deals History & Dataset
 
-As of December 2026, the verified ThinkCapital discount code is PFD — 50% OFF, which can be applied on the checkout page anytime. The newest is "12 Days Giveaway, $225K in Prizes (code PFD)".
+As of January 2027, the verified ThinkCapital discount code is PFD — 50% OFF, which can be applied on the checkout page anytime. The newest is "12 Days Giveaway, $225K in Prizes (code PFD)".
 
 > The only Prop Firm to build your personal account.
 > - Trade directly from TradingView.
